@@ -1,0 +1,26 @@
+# Backend
+target/
+*.jar
+*.war
+uploads/
+.mvn/wrapper/maven-wrapper.jar
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment (password wali file)
+application.properties
+.env
+.env.local

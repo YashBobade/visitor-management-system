@@ -1,0 +1,107 @@
+.navbar {
+  background: white;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1000;
+}
+
+/* Logo ka size - Desktop par 110px (aur bada kiya) */
+.logo img {
+  height: 110px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Desktop par menu links */
+.nav-links { 
+  display: flex; 
+  gap: 10px; 
+  align-items: center;
+}
+
+.nav-btn {
+  padding: 8px 15px;
+  border: 1px solid #cc0000;
+  background: white;
+  color: #cc0000;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.nav-btn:hover { background: #ffe5e5; }
+.nav-btn.active { background: #cc0000; color: white; }
+
+/* Hamburger Icon (Default mein hide) */
+.hamburger {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #cc0000;
+  font-weight: bold;
+}
+
+/* ========================================= */
+/* TABLET VIEW (1024px se kam screen)        */
+/* ========================================= */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 10px 20px;
+    flex-wrap: wrap;
+  }
+
+  .logo img {
+    height: 90px; /* Tablet par 90px */
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none; 
+    flex-direction: column;
+    width: 100%;
+    margin-top: 15px;
+    gap: 8px;
+    background: white;
+    padding-bottom: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 15px;
+  }
+}
+
+/* ========================================= */
+/* MOBILE VIEW (768px se kam screen)         */
+/* ========================================= */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 8px 15px;
+  }
+
+  .logo img {
+    height: 70px; /* Mobile par 70px */
+  }
+
+  .hamburger {
+    font-size: 28px;
+  }
+}

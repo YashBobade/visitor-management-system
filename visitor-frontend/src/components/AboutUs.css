@@ -1,0 +1,111 @@
+.about-container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Header Section */
+.about-header {
+  text-align: center;
+  background: white;
+  padding: 40px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.about-logo {
+  height: 80px;
+  margin-bottom: 20px;
+}
+
+.about-header h1 {
+  color: #cc0000;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.about-tagline {
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Grid Layout for Content */
+.about-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* Common Card Style */
+.about-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.about-card h2 {
+  color: #cc0000;
+  font-size: 24px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+/* Contact Details Styling */
+.info-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.info-item .icon {
+  font-size: 24px;
+}
+
+.info-item strong {
+  display: block;
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.info-item p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Services Styling */
+.service-item {
+  margin-bottom: 25px;
+}
+
+.service-item h3 {
+  color: #333;
+  font-size: 18px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.service-item p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  .about-content-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-header h1 {
+    font-size: 26px;
+  }
+}
